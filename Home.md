@@ -23,4 +23,4 @@ Commands:
 # CLI Reference
 
 - `datasetGPT`
-    - [`conversations`]()
+    - [`conversations`](/conversations)

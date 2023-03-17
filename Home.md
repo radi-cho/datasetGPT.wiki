@@ -20,7 +20,4 @@ Commands:
   conversations  Produce conversations between two gpt-3.5-turbo agents...
 ```
 
-# CLI Reference
-
-- `datasetGPT`
-    - [`conversations`](conversations)
+> See full CLI reference [here](datasetGPT).

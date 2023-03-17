@@ -19,5 +19,3 @@ Options:
 Commands:
   conversations  Produce conversations between two gpt-3.5-turbo agents...
 ```
-
-> See full CLI reference [here](datasetGPT).
